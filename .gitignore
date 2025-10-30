@@ -1,0 +1,38 @@
+# Virtual environment folders (common names)
+.venv/
+venv/
+env/
+ENV/
+
+# Ignore the large rfregressor/ venv subfolders that were used during development
+# We keep project-level files there (requirements, README) but ignore typical venv dirs
+/rfregressor/Lib/
+/rfregressor/Scripts/
+/rfregressor/Include/
+/rfregressor/Library/
+/rfregressor/DLLs/
+/rfregressor/pyvenv.cfg
+/rfregressor/*.pdb
+/rfregressor/*.dll
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Artifacts and outputs
+artifacts/
+models/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+.env
+
+# Logs
+*.log
+
+artifacts/
+rfregressor/
+data/
